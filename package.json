@@ -1,0 +1,16 @@
+{
+  "name": "anilist-cli",
+  "version": "1.0.0",
+  "main": "anime.js",
+  "type": "module",
+  "bin": {
+    "anime": "./anime.js"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": ""
+}
